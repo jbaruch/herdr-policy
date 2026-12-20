@@ -93,7 +93,7 @@ jobs:
           token: ${{ secrets.TESSL_REVIEW_TOKEN }}
       # This isolated job runs only pinned trusted actions, never PR scripts.
       - name: Review changed Tessl skills
-        uses: jbaruch/coding-policy/.github/actions/skill-review@9101b94c189c265ea61c82c071cb34b0e1c9fc32
+        uses: jbaruch/coding-policy/.github/actions/skill-review@f6f04f5a062195e209186fa2f0c718fe734652fc
         with:
           threshold: '85'
           base-ref: ${{ github.event.pull_request.base.sha || '' }}
