@@ -75,7 +75,7 @@ jobs:
       - name: Publish immutable ACR tag and asset
         # Extraction publisher with controlled Git diagnostics and tested action forwarding.
         # Renew monthly with coding-policy releases, after the candidate's review gates pass.
-        uses: jbaruch/coding-policy/.github/actions/publish-acr@0dbe6a75928d47cbd279a60fd3be3be9bf30695c
+        uses: jbaruch/coding-policy/.github/actions/publish-acr@f6f04f5a062195e209186fa2f0c718fe734652fc
         env:
           GH_TOKEN: ${{ github.token }}
         with:
